@@ -28,4 +28,14 @@ Também podemos visualizar o alinhamento de cada read individualmente no gráfic
 
 ![imagem alinhamentos](images/alinhamentos.png)
 
-Essa visualização permite ver mismatches no alinhamento, identificar e possíveis erros do sequênciamento. 
+Essa visualização permite ver mismatches no alinhamento e identificar possíveis erros do sequenciamento.
+
+## Pipeline
+
+A pipeline utilizada está disponível no arquivo: ```pipeline.sh```
+
+Para utilizar faça:
+
+```bash
+./pipeline.sh caminho/para/o/genoma.fa caminho/para/as/reads.fq
+```
