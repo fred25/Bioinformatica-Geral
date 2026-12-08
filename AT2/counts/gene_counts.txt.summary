@@ -1,0 +1,15 @@
+Status	bam/SRR36695098.sorted.bam	bam/SRR36695099.sorted.bam	bam/SRR36695100.sorted.bam	bam/SRR36695101.sorted.bam	bam/SRR36695102.sorted.bam	bam/SRR36695103.sorted.bam
+Assigned	1461423	1486321	1465499	1465304	1464080	1460996
+Unassigned_Unmapped	115766	116799	102329	137734	114942	130483
+Unassigned_Read_Type	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0
+Unassigned_MultiMapping	323202	268368	346054	281655	324850	263305
+Unassigned_Secondary	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0
+Unassigned_NoFeatures	124640	106042	66434	135165	106598	118124
+Unassigned_Overlapping_Length	0	0	0	0	0	0
+Unassigned_Ambiguity	172457	179356	213748	151976	174379	183802

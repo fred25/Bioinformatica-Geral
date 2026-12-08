@@ -1,0 +1,13 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR36695100_2	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695100_2_fastqc.zip
+FastQC	all_sections	SRR36695103_2	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695103_2_fastqc.zip
+FastQC	all_sections	SRR36695101_1	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695101_1_fastqc.zip
+FastQC	all_sections	SRR36695100_1	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695100_1_fastqc.zip
+FastQC	all_sections	SRR36695099_1	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695099_1_fastqc.zip
+FastQC	all_sections	SRR36695101_2	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695101_2_fastqc.zip
+FastQC	all_sections	SRR36695103_1	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695103_1_fastqc.zip
+FastQC	all_sections	SRR36695098_1	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695098_1_fastqc.zip
+FastQC	all_sections	SRR36695102_2	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695102_2_fastqc.zip
+FastQC	all_sections	SRR36695099_2	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695099_2_fastqc.zip
+FastQC	all_sections	SRR36695102_1	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695102_1_fastqc.zip
+FastQC	all_sections	SRR36695098_2	/home/fred/Documents/UFRGS/6s/bioinfo_geral/Bioinformatica-Geral/AT2/qc/fastqc/SRR36695098_2_fastqc.zip
